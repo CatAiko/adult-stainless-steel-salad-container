@@ -9,3 +9,12 @@
 - [Gemini 首轮任务](https://docs.google.com/document/d/1F04Zm25aK3ZukU-zTqSclvzRLNuua1QkcULbctsdP_U/edit)
 - [Drive 资料](https://drive.google.com/drive/folders/18UyM1hlgCWLVtegOK2GK_dBvpsy2KCd2)
 状态：P0 部分通过；治理与资料归档完成，ChatGPT 完整旧研究输出及 Gemini 回传待补，未定型。
+
+## P0-00 补归档
+- [原始需求](01-inputs/chatgpt-original/requirements.md)
+- [ChatGPT V1.0](01-inputs/chatgpt-original/research-v1.md)
+- [Gemini 原始正文](01-inputs/gemini-original/research-snapshot.md)
+- [引用登记](01-inputs/chatgpt-original/evidence-assets.md)
+- [原图索引](01-inputs/asset-index.md)
+- [归档验收](01-inputs/P0-00-archive-verification.md)
+以上为后续补归档；旧状态为历史，当前状态以 status.md 最新记录为准。

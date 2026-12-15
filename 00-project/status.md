@@ -6,3 +6,6 @@ D001 已确认：中高端Amazon US，减塑，不预设结构，双AI分工与D
 D002 研发决定：VERDA56与1700ml初始概念并列候选，不冻结。D003 所有频率/支付意愿/保鲜时长主张降级待核实。
 下一步：P0-G01 Gemini独立交叉评审与回传；补齐ChatGPT原始研究；P1市场和P2 VOC可并行采集，定型前须闭环。任务链接 https://docs.google.com/document/d/1F04Zm25aK3ZukU-zTqSclvzRLNuua1QkcULbctsdP_U/edit。
 P0不关闭；不得将设计参数和营销性能声称作为实测。
+
+## P0-01 续接（2026-12-14 PT）
+三原始文本已恢复并纳入本次补归档，九张图元数据已读取，详见 01-inputs/。历史缺口更新：1900ml/75ml 是 ChatGPT V1.0，1700ml/60ml 仅早期概念。P0-01审查及Gemini回传未完成，所有规格未冻结。

@@ -13,3 +13,6 @@
 视觉 https://drive.google.com/drive/folders/1f3Yt8XK1rkGCddN1oYHJcUsJcnTuUDSM
 交付 https://drive.google.com/drive/folders/1U1Inzt7WiatzQqpe5TXgQCOd5qn5k_bo
 移动仅变更父目录；共享状态不变；图片校验一致。
+
+## 后续补充（覆盖历史缺失状态，不删除原记录）
+S001 原始需求 [requirements.md](chatgpt-original/requirements.md)；S007 ChatGPT V1.0 [research-v1.md](chatgpt-original/research-v1.md) / https://docs.google.com/document/d/1DbDiCySo_N2pyLFcEzN6IlxBv3odMD39yrXv32EmqKA/edit ；S002 Gemini [正文快照](gemini-original/research-snapshot.md)；S008–S013 ChatGPT 六图及 S003–S005 Gemini 三图见 [asset-index](asset-index.md)；[引用登记](chatgpt-original/evidence-assets.md)。
