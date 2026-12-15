@@ -1,0 +1,6 @@
+id	type	source_url	date	scope	finding	limitations
+E001	brand_spec	https://bentgo.com/products/bentgo-salad-container	2026-12-14	official product page	54oz; tray installed 3.8cups; dressing 2.8oz; 1lb; $16.99	not Amazon price or performance test
+E002	brand_spec	https://www.swell.com/products/salad-bowl-kit?variant=43951023751426	2026-12-14	official variant page	64oz; 2oz cup; 1.2lb; $28 sale/$40 regular	not Amazon price or VOC
+E003	brand_spec	https://www.oxo.com/prep-go-salad-container.html	2026-12-14	official salad product	6.3cups/1.5L; 0.9lb; $16.99	not 38–42oz
+E004	brand_spec	https://blackblum.com/products/stainless-steel-box	2026-12-14	official large lunchbox	1L; 1lb; $49.95; 304; conditional leakproof claim	not proof of WTP or test
+E005	public_guidance	https://www.foodsafety.gov/blog/back-school-meal-prep-easy-1-2-3-4	2026-12-14	food safety guidance	insulated bag and two cold sources; <=4C	not validation of proposed product
