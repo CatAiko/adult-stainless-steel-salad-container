@@ -18,3 +18,10 @@
 - [原图索引](01-inputs/asset-index.md)
 - [归档验收](01-inputs/P0-00-archive-verification.md)
 以上为后续补归档；旧状态为历史，当前状态以 status.md 最新记录为准。
+
+## P0-01 独立审查交付
+- [独立审查](02-research/P0-01-independent-review.md)
+- [差异矩阵](02-research/P0-01-conflict-matrix.md)
+- [候选架构与验证](02-research/P0-01-architecture-validation.md)
+- [P1/P2规划](02-research/P1-P2-plan.md)
+P0仍开放：Gemini回传待验证，P1/P2公开研究可并行，所有规格不冻结。

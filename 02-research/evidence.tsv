@@ -4,3 +4,16 @@ E002	brand_spec	https://www.swell.com/products/salad-bowl-kit?variant=4395102375
 E003	brand_spec	https://www.oxo.com/prep-go-salad-container.html	2026-12-14	official salad product	6.3cups/1.5L; 0.9lb; $16.99	not 38–42oz
 E004	brand_spec	https://blackblum.com/products/stainless-steel-box	2026-12-14	official large lunchbox	1L; 1lb; $49.95; 304; conditional leakproof claim	not proof of WTP or test
 E005	public_guidance	https://www.foodsafety.gov/blog/back-school-meal-prep-easy-1-2-3-4	2026-12-14	food safety guidance	insulated bag and two cold sources; <=4C	not validation of proposed product
+
+E006	brand_spec	https://bentgo.com/products/bentgo-salad-container	2026-12-14	Bentgo plastic salad product	6.75 cups bare; 3.8 cups installed; dressing 2.8oz≈83ml; difference≈44%	brand specs; not measured; prior 89ml incorrect
+E007	brand_spec	https://bentgo.com/products/bentgo-glass-salad-container	2026-12-14	Bentgo glass product	7.6 cups; dressing 3oz≈89ml; investigate discrepancy with ml field	brand specs; no actual weighing; verify SKU
+E008	brand_spec	https://www.swell.com/products/salad-bowl-kit	2026-12-14	Swell official kit	64oz/2oz; variant-specific leakproof claim	brand claim not independent test; historical version may differ
+E009	brand_page	https://www.planetbox.com/products/to-go-salad-bowl-kit	2026-12-14	PlanetBox comparison	glass/steel/silicone alternative; capacity and weight need exact variant check	no inferred review frequency
+E010	regulatory_reference	https://www.ecfr.gov/current/title-21/section-177.2600	2026-12-14	repeated-use rubber articles	applicability depends on composition and intended contact conditions	no product compliance determination
+E011	public_guidance	https://www.foodsafety.gov/blog/back-school-meal-prep-easy-1-2-3-4	2026-12-14	perishable lunch cold chain	insulated bag and cold sources; not single wall steel guarantee	no 6–8h performance claim
+E012	derived_calculation	01-inputs/chatgpt-original/research-v1.md	2026-12-14	candidate 1900ml	500–600ml tray displacement allowance; 550g nominal mass budget	assumed not CAD
+E013	derived_calculation	01-inputs/gemini-original/research-snapshot.md	2026-12-14	candidate 1656ml	325–414ml tray displacement allowance; 34mm depth vs envelope risk	assumed not CAD
+E014	visual_observation	01-inputs/asset-index.md	2026-12-14	9 original files	9/9 actual downloaded byte MD5 match; ChatGPT crops from combined image; Gemini opposite vs adjacent latches	concept not CAD
+E015	unverified_historical	01-inputs/chatgpt-original/evidence-assets.md	2026-12-14	historical VOC references	leaks/lid without tray/clasp/smell/wet toppings require recoverable individual sources	no frequency or count accepted
+E016	unverified_historical	01-inputs/gemini-original/research-snapshot.md	2026-12-14	Gemini VOC and commercial claims	3–15 uses; square preference; WTP; 60–90% cost difference; 6–8h not validated	no sample or traceable source
+E017	unverified_patent	01-inputs/chatgpt-original/research-v1.md	2026-12-14	USD1133788S1 USD1125933S1 USD912473S1	search leads only; verify legal status and claim/design scope	no FTO or legal opinion
